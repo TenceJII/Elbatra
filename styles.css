@@ -56,12 +56,12 @@
 
 :root {
   /* INSTRUKSI: Warna Utama - Ganti sesuai brand/tema Anda */
-  --primary-color: #3498db;     /* Warna utama (biru) - digunakan untuk button, link, aksen */
+  --primary-color: #005892;     /* Warna utama (biru) - digunakan untuk button, link, aksen */
   --secondary-color: #2980b9;   /* Gradasi/aksen untuk primary - digunakan untuk hover, gradient */
   
   /* INSTRUKSI: Warna Teks */
   --text-color: #2c3e50;        /* Warna judul dan heading (gelap) */
-  --body-color: #333;           /* Warna teks paragraf normal */
+  --body-color: #690000;           /* Warna teks paragraf normal */
   --muted-color: #666;          /* Warna teks sekunder/kurang penting */
   
   /* INSTRUKSI: Warna Background */
